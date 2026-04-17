@@ -1,0 +1,74 @@
+[
+  {
+    "id": "slope",
+    "title": "Slope",
+    "description": "A fast-paced 3D running game where you control a ball rolling down a slope.",
+    "thumbnail": "https://picsum.photos/seed/slope/400/225",
+    "iframeUrl": "https://kdata1.com/2020/05/slope/",
+    "category": "Action",
+    "tags": ["3D", "Fast", "Ball"]
+  },
+  {
+    "id": "retro-bowl",
+    "title": "Retro Bowl",
+    "description": "The perfect game for the armchair quarterback to finally prove a point.",
+    "thumbnail": "https://picsum.photos/seed/retrobowl/400/225",
+    "iframeUrl": "https://game316011.konggames.com/gamez/0031/6011/live/index.html",
+    "category": "Sports",
+    "tags": ["Football", "Retro", "Strategy"]
+  },
+  {
+    "id": "tunnel-rush",
+    "title": "Tunnel Rush",
+    "description": "Speed through tunnels and avoid obstacles in this high-octane racer.",
+    "thumbnail": "https://picsum.photos/seed/tunnelrush/400/225",
+    "iframeUrl": "https://tunnelrush.org/game/tunnel-rush",
+    "category": "Action",
+    "tags": ["Speed", "Reflex", "3D"]
+  },
+  {
+    "id": "cookie-clicker",
+    "title": "Cookie Clicker",
+    "description": "The original idle game where you click to make cookies.",
+    "thumbnail": "https://picsum.photos/seed/cookie/400/225",
+    "iframeUrl": "https://orteil.dashnet.org/cookieclicker/",
+    "category": "Idle",
+    "tags": ["Clicker", "Infinite", "Addictive"]
+  },
+  {
+    "id": "2048",
+    "title": "2048",
+    "description": "Join the numbers to get to the 2048 tile!",
+    "thumbnail": "https://picsum.photos/seed/2048/400/225",
+    "iframeUrl": "https://play2048.co/",
+    "category": "Puzzle",
+    "tags": ["Numbers", "Logic", "Classic"]
+  },
+  {
+    "id": "bitlife",
+    "title": "BitLife",
+    "description": "A life simulator where you make choices from birth to death.",
+    "thumbnail": "https://picsum.photos/seed/bitlife/400/225",
+    "iframeUrl": "https://bitlifeonline.io/game/bitlife",
+    "category": "Simulation",
+    "tags": ["Life", "Text-based", "Choices"]
+  },
+  {
+    "id": "basket-random",
+    "title": "Basket Random",
+    "description": "A fun and chaotic 2-player basketball game where everything is random! Score baskets in various environments with unpredictable physics.",
+    "thumbnail": "https://picsum.photos/seed/basketball/400/225",
+    "iframeUrl": "https://www.twoplayergames.org/embed/basket-random",
+    "category": "Sports",
+    "tags": ["2 Player", "Physics", "Sports"]
+  },
+  {
+    "id": "football-bros",
+    "title": "Football Bros",
+    "description": "A fast-paced, fun American football game! Play as your favorite team and lead them to victory with simple controls and exciting gameplay.",
+    "thumbnail": "https://picsum.photos/seed/footballbros/400/225",
+    "iframeUrl": "https://www.twoplayergames.org/embed/football-bros",
+    "category": "Sports",
+    "tags": ["Football", "Sports", "2 Player"]
+  }
+]
